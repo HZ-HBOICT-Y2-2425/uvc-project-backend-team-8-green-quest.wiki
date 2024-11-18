@@ -16,5 +16,5 @@
 # Technical Requirements
 * Frontend: Built with SvelteKit.
 * Backend: Node.js with Express (microservices architecture planned).
-* Database: To be finalized (e.g., MongoDB, PostgreSQL).
-* Deployment: Will use Docker for containerized deployment.
+* Database: ?
+* Deployment: ?
