@@ -9,7 +9,7 @@
 ## Virtual Garden:
 * Users can spend earned coins to upgrade their virtual gardens.
 * Items become available as users save more CO2.
-##Leaderboards:
+## Leaderboards:
 * Compare progress with friends or globally.
 * Ordered by descending CO2 savings.
 
