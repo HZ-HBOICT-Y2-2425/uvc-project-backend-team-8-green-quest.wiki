@@ -12,3 +12,6 @@
 
 ## Emotional Design:
   Users experience a sense of achievement through features like unlocking shop items and customizing their gardens. Progress in challenges and leaderboard rankings fosters motivation.
+
+## Prototype
+[Link to the prototype](https://www.figma.com/design/XyVQdVUnH3ULQhQfeKkVCe/Untitled?node-id=0-1&t=EDYaqYgjHNcVTaPM-1)
