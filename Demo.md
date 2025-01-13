@@ -1,15 +1,9 @@
 ## Demo 1
-
-| **Start** | • Collect detailed user feedback (e.g., smoker motivators, bike substitution habits).
-• Test gamification ideas with prototypes.
-• Design engaging mechanics for specific user challenges. |
+| **Start** | • Collect detailed user feedback (e.g., smoker motivators, bike substitution habits). <br> • Test gamification ideas with prototypes. <br> • Design engaging mechanics for specific user challenges. |
 | --- | --- |
-| **Stop** | • Overcomplicating the first version with extra features.
-• Diverting focus from prioritized use cases.
-• Assuming "fun" works universally without testing. |
-| **Keep** | • Building a simple and functional first version.
-• Following your clear plan and roadmap.
-• Prioritizing strong design and layout. |
+| **Stop** | • Overcomplicating the first version with extra features. <br> • Diverting focus from prioritized use cases. <br> • Assuming "fun" works universally without testing. |
+| **Keep** | • Building a simple and functional first version. <br> • Following your clear plan and roadmap. <br> • Prioritizing strong design and layout. |
+
 
 ### Feedback for Demo Sprint 1
 
@@ -36,11 +30,11 @@ Biggest Challenge
 
 Summary of the demo
 
-| **Start** | • Thinking about deployment (research Versel) 
-• User development |
+| **Start** | • Thinking about deployment (research Versel) <br> • User development |
 | --- | --- |
 | **Stop** | • Using JS for the rendering of the Garden (use CanvasRenderer instead) |
 | **Keep** | • Progressing through the user stories |
+
 
 ### Feedback for Demo Sprint 2
 
@@ -65,9 +59,9 @@ Summary of the demo
 
 | **Start** | - Developing the ability to share the garden on social media as an alternative to direct user-to-user connection |
 | --- | --- |
-| **Stop** | - adding features when the previous ones are not completely finished |
-| **Keep** | - prioritizing features that improve user interaction and engagement
-- Maintaining a good layout and color palette |
+| **Stop** | - Adding features when the previous ones are not completely finished |
+| **Keep** | - Prioritizing features that improve user interaction and engagement <br> - Maintaining a good layout and color palette |
+
 
 ### Feedback for Demo Sprint 3
 
