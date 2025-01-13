@@ -1,4 +1,6 @@
-## Sprint 1
+## Tasks
+
+### Sprint 1
 | **Task**                                | **Assignee**                   | **Estimated hours** | **Spent hours** | **Progress**   |
 | --------------------------------------- | ------------------------------ | ------------------- | --------------- | -------------- |
 | Design info page                        | Rayan Samman                   | 4 Hours             | 4 Hours         | Done           |
@@ -20,7 +22,7 @@
 | Fix backend                             | Simeon Atanasov & Polly Vladimirova | 1 Hour          | 1 Hour          | Done           |
 
 
-## Sprint 2
+### Sprint 2
 | **Task**                                   | **Assignee**                       | **Estimated hours** | **Spent hours** | **Progress**   |
 | ------------------------------------------ | ---------------------------------- | ------------------- | --------------- | -------------- |
 | User Challenge                             | Andrea                            | 4                   | 7               | Done           |
@@ -56,7 +58,7 @@
 | Design document update                    | Chavdar, Polly                     | 2                   | 4               | Done           |
 
 
-## Sprint 3
+### Sprint 3
 | **Task**                                               | **Assignee**                | **Estimated hours** | **Spent hours** | **Progress** |
 | ------------------------------------------------------ | --------------------------- | ------------------- | --------------- | ------------ |
 | API User Specification                                  | Simeon                      | 1 hour              | 0.5 hours       | Done         |
@@ -78,3 +80,27 @@
 | Sprint report 3                                         | Simeon                      | 2 hours             | 4 hours         | Done         |
 | Include feedback for previous reports                   | Polly                       | 2 hours             | 6 hours         | Done         |
 | Make the challenges appear 3 times per day and not on every refresh | Andrea                      | 1 hour              | 5 hours         | Done         |
+
+## Retro
+### Sprint 1
+| **Sprint 1** |  | **Votes** |
+| --- | --- | --- |
+| **Start** | 1. Delivering the final product <br> 2. Start polishing the project | 1. 0 votes <br> 2. 6 votes |
+| **Stop** | 1. Overlooking the complexity of the project <br> 2. Panicking about the size of the project | 1. 0 votes <br> 2. 6 votes |
+| **Keep** | 1. Progressing through the project <br> 2. Showing up to team meetings | 1. 5 votes <br> 2. 1 vote |
+
+
+### Sprint 2
+| **Sprint 2** |  | **Votes** |
+| --- | --- | --- |
+| **Start** | 1. Delivering the final product <br> 2. Start polishing the project | 1. 0 votes <br> 2. 6 votes |
+| **Stop** | 1. Overlooking the complexity of the project <br> 2. Panicking about the size of the project | 1. 0 votes <br> 2. 6 votes |
+| **Keep** | 1. The positive vibes <br> 2. Helping each other <br> 3. Completing tasks on time | 1. 1 vote <br> 2. 5 votes <br> 3. 0 votes |
+
+
+### Sprint 3
+| **Sprint 3** |  | **Votes** |
+| --- | --- | --- |
+| **Start** | 1. deploying the app <br> 2. finishing the CIN report | 1. 1 vote <br> 2. 5 votes |
+| **Stop** | 1. coming unprepared to retro <br> 2. ignoring the importance of retro | 1. 0 votes <br> 2. 6 votes |
+| **Keep** | 1. polishing the project <br> 2. attending meetings | 1. 5 votes <br> 2. 1 vote |
