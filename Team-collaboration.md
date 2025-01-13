@@ -37,12 +37,13 @@
 | Reconnect Challenges from homepage        | Joao                               | 4                   | 7               | Done           |
 | Profile design                             | Polly                              | 3                   | 1               | Done           |
 | Backend pipeline                           | Andrea                             | 2                   | 2               | Done           |
-| Remove js from info page                  | Rayan                              | 1                   | 1               | Done           |
+| Remove js from info page                  | Rayan                              | 2                   | 3               | Done           |
 | Prototype fix                              | Polly                              | 2                   | 1               | Done           |
 | Sprint document – complete and submit      | Polly                              | 1                   | 1               | Done           |
 | Add impact to challenges                   | Chavdar                            | 1                   | 1               | Done           |
-| Shop items images                          | Rayan                              | 1                   | 0.5             | Done           |
+| Shop items images                          | Rayan                              | 1                   | 1             | Done           |
 | Garden image                               | Polly                              | 1                   | 0.5             | Done           |
+| Login and registration             | Rayan                              | 4                   | 5               | Done           |
 | Garden moves                               | Andrea                             | 0.5                 | 1               | Done           |
 | Challenges coins                           | Chavdar                            | 1                   | 1               | Done           |
 | Make button dynamic                        | Chavdar and Rayan                  | 2                   | 3               | Done           |
