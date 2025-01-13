@@ -1,3 +1,4 @@
+## System Requirements
 
 ID | Type | Category | Description | Priority | SDLC status | Related use case
 -- | -- | -- | -- | -- | -- | --
@@ -61,4 +62,55 @@ ID | Type | Category | Description | Priority | SDLC status | Related use case
 48 | PR |   | The project builds upon previous Design Thinking outcomes. | Must Have | - | -
 49 | PR | Project | The app must return CO2 reduced in the specified format. | Must Have | - | -
 
+## Backlog
+### Sprint 1
+| **Requirement ID** | **Task** |
+| ------------------ | -------- |
+| 16                 | Implement a garden-rendering component and integrate it with the user’s saved data. |
+| 17                 | Add drag-and-scroll functionality to the garden view using a library or custom code. |
+| 51                 | Movement in the garden |
+| 22                 | Develop and connect a challenge-fetching mechanism to the daily challenge API or logic. |
+| 23                 | Add coins “worth” to the challenge component based on the difficulty level. |
+| 24                 | Create a modal or detailed view component to show the challenge description. |
+| 59                 | Include impact to the challenges so the CO2 is easy to understand |
+| 29                 | Implement a CO2 tracking system and display saved CO2 in the user interface. |
+| 31                 | Integrate real-life CO2 comparison data and add a feature to display relatable examples. |
+| 32                 | Design an accessible information section and link it from the footer. |
+| 33                 | Populate the information section with app-related details and ensure it is user-friendly. |
+| 42                 | Create 2 microservices |
+| 43                 | Set up the project architecture using SvelteKit for frontend and NodeJS/Express for backend. |
+| 46                 | Establish coding standards, linting rules, and code review protocols. |
+| 48                 | Review and integrate findings from the Design Thinking phase into the project. |
+
+
+### Sprint 2
+| **Requirement ID** | **Task** |
+| ------------------ | -------- |
+| 2                  | Build an API endpoint to create a user profile. <br> Design the database schema for storing user profiles. <br> Create a UI for user profile creation. |
+| 3                  | Create an API endpoint to fetch user profile details. |
+| 4                  | Add a field to the user profile schema to store the number of completed challenges. <br> Create an API method to update and retrieve the number of completed challenges. <br> Add a section in the profile UI to display the number of challenges completed. <br> Integrate logic to fetch and display the count dynamically. |
+| 15                 | Ensure consistency with each user. |
+| 18                 | Build an API method to handle tree purchase transactions. |
+| 20                 | Update the user’s garden and balance when a tree is purchased. <br> Validate the user has enough coins or credits to buy a tree. <br> Implement a "Buy" button that triggers the purchase API. <br> Create an API to manage the placement of trees on specific spots. |
+| 25                 | Add logic to calculate and update the CO2 saved in the database. <br> Create an API endpoint to handle CO2 updates. |
+| 26                 | Implement a method to mark a challenge as completed. <br> Update the API to remove completed challenges from the daily list dynamically. |
+| 27                 | Add a coin reward field to the challenge schema. <br> Update the user’s coin balance upon completion. <br> Create a method to handle rewards distribution. |
+| 28                 | Create an API endpoint to fetch the user’s CO2 savings. <br> Add a CO2 savings section to the profile UI. <br> Ensure data consistency in updates. |
+| 30                 | Extend the CO2 savings API to fetch global totals. <br> Add logic to calculate the user’s contribution to the total CO2 savings. |
+| 37                 | Add a coin balance field to the user profile schema. <br> Create an API endpoint to fetch the user’s coin balance. <br> Display the balance on the UI. |
+
+
+### Sprint 3
+| **Requirement ID** | **Task** |
+| ------------------ | -------- |
+| 5                  | Add a habit attribute to the system, with the help of which the game will give personalized tasks. |
+| 21                 | By increasing the CO2 reduced, the user unlocks new items. |
+| 34                 | Create a leaderboard of all users. |
+| 36                 | Order the leaderboard from most CO2 saved to least. |
+| 41                 | By registering, a new user is created. |
+| 42                 | All the microservices should be connected with the gateway. |
+| 47                 | The project must be entirely done and functional in 6 weeks. |
+| 49                 | We need to use a specific format for the amount of CO2 reduced (decimal numbers). |
+| 62                 | Create and connect an error page. |
+| 63                 | Create a uniform UI. |
 
